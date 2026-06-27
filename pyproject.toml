@@ -1,0 +1,27 @@
+[project]
+name = "sentinel"
+version = "0.1.2"
+description = "Threat intelligence CLI for SOC analysts"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "SentinelCLI Contributors"}
+]
+
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.0",
+    "ipwhois>=1.2",
+    "python-dotenv>=1.0"
+]
+
+[project.scripts]
+sentinel = "sentinel.core.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
