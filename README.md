@@ -252,6 +252,6 @@ Este proyecto se distribuye bajo licencia **MIT**.
 
 **Nacho Naves**
 
-Desarrollador Python y estudiante de Ciberseguridad especializado en automatización, Blue Team y desarrollo de herramientas para analistas SOC.
+Desarrollador Python y estudiante de Ciberseguridad.
 
 Sentinel es un proyecto en continuo desarrollo y cualquier sugerencia o aportación será siempre bienvenida.
